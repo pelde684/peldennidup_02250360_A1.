@@ -85,7 +85,7 @@ def specific_word_counter():
         print("Error: File not found. Please make sure the file exists in the same folder.")
 
 
-# --------------------------------------------------------------
+
 # Main Menu
 
 def main():
@@ -128,6 +128,6 @@ def main():
 
 # --------------------------------------------------------------
 # Run the Program
-# --------------------------------------------------------------
+
 if __name__ == "__main__":
     main()
